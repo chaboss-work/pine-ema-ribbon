@@ -21,7 +21,7 @@ EMA is filled, a long trend EMA shows the bigger picture, and crosses are marked
 
 ## More indicators
 This is one of the five indicators in the
-**[Pine Script Indicator Pack](https://whop.com/chaboss/products/pine-script-indicator-pack-tradingview/)** ($12).
+**Pine Script Indicator Pack** (moving to our [itch.io store](https://chaboss-work.itch.io/), back soon).
 The pack also has an RSI divergence marker, session high/low levels, VWAP with deviation bands and a
 multi-timeframe trend dashboard, each with alerts and full Pine v6 source.
 
